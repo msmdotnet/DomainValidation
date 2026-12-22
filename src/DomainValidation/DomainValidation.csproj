@@ -1,14 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
    
   </PropertyGroup>
-
-  <ItemGroup>
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.7" />
-  </ItemGroup>
 
   <ItemGroup>
     <Compile Update="Resources\ErrorMessages.Designer.cs">
@@ -27,7 +23,7 @@
 
   <PropertyGroup>
     <PackageId>MSMDotNet.DomainValidation</PackageId>
-    <Version>1.0.0</Version>
+    <Version>2.0.0</Version>
     <Authors>Miguel Muñoz Serafín</Authors>
     <Company>MSMDotNet</Company>
     <Description>Una biblioteca .NET para validación de reglas de negocio en aplicaciones que implementan Clean Architecture, desarrollada durante el entrenamiento "Introducción a Clean Architecture en aplicaciones .NET".</Description>
@@ -44,18 +40,23 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
 
     <PackageReleaseNotes>
-      v1.0.0
-      - Versión inicial
-      - Soporte para validación de reglas de negocio
-      - Implementación de principios Clean Architecture
-      - Documentación completa incluida
-    </PackageReleaseNotes>
+		v2.0.0
+		- Requiere .NET 11
+		- SetValidator acepta cualquier colección (List, arreglos, IReadOnlyCollection, etc.)
+		- SetValidator permite validar objetos anidados (por ejemplo, DeliveryAddress.Street)
+
+		v1.0.0
+		- Versión inicial
+		- Soporte para validación de reglas de negocio
+		- Implementación de principios Clean Architecture
+		- Documentación completa incluida
+	</PackageReleaseNotes>
 
     <PackageTags>clean-architecture;business-rules;validation;dotnet;csharp;architecture</PackageTags>
 
     <Title>Clean Architecture: DomainValidation</Title>
 
-    <Copyright>Copyright © Miguel Muñoz Serafín 2025</Copyright>
+    <Copyright>Copyright © Miguel Muñoz Serafín 2026</Copyright>
 
     <IncludeSymbols>True</IncludeSymbols>
 
